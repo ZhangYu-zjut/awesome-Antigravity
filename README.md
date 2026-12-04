@@ -43,6 +43,10 @@ Google Antigravity is the first "Agent-first" IDE, powered by Gemini 3. It chang
 * ​**"Agent Stuck" Fixes**​: What to do when Mission Control freezes.
 * ​**Extension Compatibility List**​: Which VS Code extensions work perfectly in Antigravity.
 
+### Extensions & Community Tools
+
+* **[antigravity-isdou-theme](https://github.com/isdou/antigravity-isdou-theme)** - Zero-patch runtime CDP UI overhaul for Google Antigravity Desktop (macOS, Windows, Linux) with light/dark themes, Simplified Chinese localization, dual 5h/weekly quota HUD, UI asset library, skill token auditor, and lossless restore.
+
 ## Why use the Website?
 
 While this repo serves as an index, our website [**awesome-antigravity.com**](https://www.google.com/url?sa=E&source=gmail&q=https://awesome-antigravity.com/ "null") offers:
