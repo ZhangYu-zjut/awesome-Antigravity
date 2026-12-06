@@ -43,6 +43,10 @@ Google Antigravity is the first "Agent-first" IDE, powered by Gemini 3. It chang
 * ​**"Agent Stuck" Fixes**​: What to do when Mission Control freezes.
 * ​**Extension Compatibility List**​: Which VS Code extensions work perfectly in Antigravity.
 
+### Extensions & Community Tools
+
+* **[agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard)** - Local context window, token usage, prompt-cache hit rate, 5h/weekly quota dashboard, and optional non-invasive UI localization for Google Antigravity Desktop, IDE, and CLI without modifying `app.asar`.
+
 ## Why use the Website?
 
 While this repo serves as an index, our website [**awesome-antigravity.com**](https://www.google.com/url?sa=E&source=gmail&q=https://awesome-antigravity.com/ "null") offers:
