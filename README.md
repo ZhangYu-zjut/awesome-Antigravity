@@ -35,6 +35,7 @@ Google Antigravity is the first "Agent-first" IDE, powered by Gemini 3. It chang
 
 * ​**Full-Stack Feature Build**​: A step-by-step instruction set to make an Agent build a backend API endpoint AND the frontend UI in one go.
 * ​**Legacy Refactor**​: How to guide an Agent to refactor old codebases without breaking dependencies.
+* **[Antigravity Remote](https://github.com/loginov-kirill/antigravity-remote)**: Open-source native SwiftUI iOS, Apple Watch, and macOS Dynamic Island HUD companion for monitoring Antigravity sessions, approving tool executions, and previewing localhost ports on mobile.
 * [*👉 Get the templates here...*](https://www.google.com/url?sa=E&source=gmail&q=https://awesome-antigravity.com/ "null")
 
 ### Troubleshooting & Fixes
