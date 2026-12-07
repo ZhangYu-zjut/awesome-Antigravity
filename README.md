@@ -41,7 +41,8 @@ Google Antigravity is the first "Agent-first" IDE, powered by Gemini 3. It chang
 
 * ​**Rate Limit Bypass Strategies**​: How to optimize context windows to save credits.
 * ​**"Agent Stuck" Fixes**​: What to do when Mission Control freezes.
-* ​**Extension Compatibility List**​: Which VS Code extensions work perfectly in Antigravity.
+* **Extension Compatibility List**: Which VS Code extensions work perfectly in Antigravity.
+* [**Antigravity Resets**](https://reset-antigravity.com) ([GitHub](https://github.com/NileDD/antigravity-resets)): Real-time global quota reset tracker, 26-week reset heatmap, and free email/RSS alerts for Google Antigravity.
 
 ## Why use the Website?
 
