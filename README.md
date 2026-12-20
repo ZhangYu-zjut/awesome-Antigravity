@@ -43,6 +43,11 @@ Google Antigravity is the first "Agent-first" IDE, powered by Gemini 3. It chang
 * ​**"Agent Stuck" Fixes**​: What to do when Mission Control freezes.
 * ​**Extension Compatibility List**​: Which VS Code extensions work perfectly in Antigravity.
 
+### Remote Control & Plugins
+
+- **[antigravity-feishu-relay](https://github.com/jiangyz-125/antigravity-feishu-relay)** - Native Antigravity 2.0 plugin (Sidecar + Skills + Hooks) to control live Desktop sessions from a 1v1 Feishu / Lark bot chat with 1:1 Pin drawer sync, subagent status, and zero group permissions.
+
+
 ## Why use the Website?
 
 While this repo serves as an index, our website [**awesome-antigravity.com**](https://www.google.com/url?sa=E&source=gmail&q=https://awesome-antigravity.com/ "null") offers:
