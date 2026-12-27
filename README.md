@@ -42,6 +42,7 @@ Google Antigravity is the first "Agent-first" IDE, powered by Gemini 3. It chang
 * ​**Rate Limit Bypass Strategies**​: How to optimize context windows to save credits.
 * ​**"Agent Stuck" Fixes**​: What to do when Mission Control freezes.
 * ​**Extension Compatibility List**​: Which VS Code extensions work perfectly in Antigravity.
+* [**ZRagy**](https://github.com/zamallrock/zragy) ([Docs](https://zamallrock.github.io/zragy/)): Clean-room Pure Rust (`std`-only, zero external crates) Gemini Web relay plugin and MCP server for Antigravity Desktop (macOS, Linux, Windows) and Antigravity ZR (Android) that routes daily chat to a separate Gemini Web quota at 0 Antigravity tokens with 1-to-1 two-way sync and automatic `@local` coding handoff.
 
 ## Why use the Website?
 
