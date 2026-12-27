@@ -43,6 +43,10 @@ Google Antigravity is the first "Agent-first" IDE, powered by Gemini 3. It chang
 * ​**"Agent Stuck" Fixes**​: What to do when Mission Control freezes.
 * ​**Extension Compatibility List**​: Which VS Code extensions work perfectly in Antigravity.
 
+### Extensions & Community Tools
+
+* **[antigravity-cli-rules](https://github.com/ngdtin979/antigravity-cli-rules)** - Pure `x86_64` NASM (`Apache-2.0`, zero dependencies) 9-tool `stdio` MCP accelerator, RTK terminal output compressor, BM25+Trigram RRF context search, PageRank code knowledge graph, 4-event governance hooks, and 14 global skills across Linux, macOS, and Windows.
+
 ## Why use the Website?
 
 While this repo serves as an index, our website [**awesome-antigravity.com**](https://www.google.com/url?sa=E&source=gmail&q=https://awesome-antigravity.com/ "null") offers:
