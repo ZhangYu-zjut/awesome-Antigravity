@@ -42,6 +42,7 @@ Google Antigravity is the first "Agent-first" IDE, powered by Gemini 3. It chang
 * ​**Rate Limit Bypass Strategies**​: How to optimize context windows to save credits.
 * ​**"Agent Stuck" Fixes**​: What to do when Mission Control freezes.
 * ​**Extension Compatibility List**​: Which VS Code extensions work perfectly in Antigravity.
+* [**Model Watchdog**](https://github.com/threadshare/antigravity-model-watchdog): Native Go MCP App quality radar and opt-in Smart Guard for Google Antigravity that diagnoses subagent model downgrades, >64K expired-cache chats (`/compact`), zero-thinking replies, blind edits, and silent backend model swaps.
 
 ## Why use the Website?
 
