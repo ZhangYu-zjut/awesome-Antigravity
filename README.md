@@ -42,6 +42,7 @@ Google Antigravity is the first "Agent-first" IDE, powered by Gemini 3. It chang
 * ​**Rate Limit Bypass Strategies**​: How to optimize context windows to save credits.
 * ​**"Agent Stuck" Fixes**​: What to do when Mission Control freezes.
 * ​**Extension Compatibility List**​: Which VS Code extensions work perfectly in Antigravity.
+* [**Model Routing Guard**](https://github.com/threadshare/antigravity-model-routing-guard): Zero-dependency native Go plugin for Google Antigravity that prevents the `"pro"` model alias from silently routing chats, subagents, swarms, and workflows to Helium, with hourly live runtime probing and automatic self-disarm.
 
 ## Why use the Website?
 
