@@ -42,6 +42,7 @@ Google Antigravity is the first "Agent-first" IDE, powered by Gemini 3. It chang
 * ​**Rate Limit Bypass Strategies**​: How to optimize context windows to save credits.
 * ​**"Agent Stuck" Fixes**​: What to do when Mission Control freezes.
 * ​**Extension Compatibility List**​: Which VS Code extensions work perfectly in Antigravity.
+* [**Context Hygiene**](https://github.com/threadshare/antigravity-context-hygiene): Startup context radar and 1-click slimming MCP App UI for Google Antigravity (`CGO_ENABLED=0` Go, 0.00 ms turn overhead) that inspects exact system prompt text sent to the AI, combines multi-skill suites, scopes skills per workspace via `.agents/skills.json`, and auto-sleeps idle skills and MCP servers with lossless 1-click Undo.
 
 ## Why use the Website?
 
